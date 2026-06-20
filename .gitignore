@@ -1,0 +1,14 @@
+.DS_Store
+**/.DS_Store
+*.pth
+*.pt
+venv/
+.venv/
+node_modules/
+dist/
+backend/uploads/
+backend/outputs/
+backend/model_defs.py
+*.db
+__pycache__/
+*.pyc
