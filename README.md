@@ -52,9 +52,17 @@ CAMUS Results:
 
 | Metric | Value |
 | --- | --- |
-| Segmentation Dice | [0.931] |
+| Segmentation Dice | 0.931 |
 | EF MAE | 5.43 |
 | EF correlation (r) | 0.832 |
+
+
+Echonet Results:
+
+| Metric | Value |
+| --- | --- |
+| EF MAE | 7.90 |
+| EF correlation (r) | 0.76 |
 
 ## Notes
 
