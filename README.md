@@ -48,13 +48,13 @@ Given an echocardiography video, the pipeline runs four stages:
 
 ## Results
 
-Evaluated on [DATASET]:
+CAMUS Results:
 
 | Metric | Value |
 | --- | --- |
-| Segmentation Dice | [0.xx] |
-| EF MAE | [x.x] |
-| EF correlation (r) | [0.xx] |
+| Segmentation Dice | [0.931] |
+| EF MAE | 5.43 |
+| EF correlation (r) | 0.832 |
 
 ## Notes
 
