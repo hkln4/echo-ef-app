@@ -68,5 +68,5 @@ Echonet Results:
 
 This is a research and demonstration project. It is not a medical device and its
 output must not be used for clinical diagnosis. The models were trained on
-[EchoNet-Dynamic] data; videos from other sources may produce lower-quality
+CAMUS and EchoNet-Dynamic data; videos from other sources may produce lower-quality
 segmentation due to domain shift.
